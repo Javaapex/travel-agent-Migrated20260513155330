@@ -48,3 +48,7 @@ tasks {
         dependsOn(jacocoTestCoverageVerification)
     }
 }
+
+tasks.withType<org.gradle.api.tasks.testing.Test>().configureEach {
+    useJUnitPlatform()
+}
